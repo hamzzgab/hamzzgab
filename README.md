@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="Scattered squares fall into neat rows, then every one gets checked" width="100%">
 </picture>
+</p>
 
 Software engineer in Dublin. I build data systems that handle billions of rows and prove the output is right.
 
