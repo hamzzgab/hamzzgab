@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-Software engineer in Dublin. I build data systems that handle billions of rows and prove the output is right.
+**Software and data engineer in Dublin.** Billions of rows, checked.
 
 <p>
 <a href="https://www.hamzagabajiwala.com/?ref=github"><picture>
@@ -28,12 +28,10 @@ Software engineer in Dublin. I build data systems that handle billions of rows a
   </picture></a>
 </p>
 
-### Projects
-
-- **[Run my pipeline](https://www.hamzagabajiwala.com/?ref=github#demo)**: a three-round browser game about scaling, teaching and guarding a data pipeline
-- **[URL Shortener](https://github.com/hamzzgab/url-shortener)**: Base62 IDs, Postgres and Redis caching, built with FastAPI
-- **[DAS-GAN](https://github.com/hamzzgab/das-gan)**: GANs that create extra training data for image classifiers
-- **[Menace of the Seagull](https://github.com/hamzzgab/menace-of-the-seagull)**: a VR game where a seagull attacks you
+- **[Run my pipeline](https://www.hamzagabajiwala.com/?ref=github#demo)**: play my data pipeline game
+- **[URL Shortener](https://github.com/hamzzgab/url-shortener)**: FastAPI, Postgres, Redis
+- **[DAS-GAN](https://github.com/hamzzgab/das-gan)**: AI-made training images
+- **[Menace of the Seagull](https://github.com/hamzzgab/menace-of-the-seagull)**: VR bird attack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/>
@@ -43,7 +41,4 @@ Software engineer in Dublin. I build data systems that handle billions of rows a
   <img src="assets/icons/kafka.svg" height="48" alt="Apache Kafka"/>
   <img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS"/>
   <img src="https://skillicons.dev/icons?i=elasticsearch" height="48" alt="Elasticsearch / OpenSearch"/>
-  <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"/>
-  <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/>
-  <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/>
 </p>
