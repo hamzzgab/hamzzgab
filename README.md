@@ -1,18 +1,14 @@
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/>
-  <img src="https://skillicons.dev/icons?i=scala" height="48" alt="Scala"/>
-  <img src="assets/icons/spark.svg" height="48" alt="Apache Spark"/>
-  <img src="assets/icons/airflow.svg" height="48" alt="Apache Airflow"/>
-  <img src="assets/icons/kafka.svg" height="48" alt="Apache Kafka"/>
-  <img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS"/>
-  <img src="https://skillicons.dev/icons?i=elasticsearch" height="48" alt="Elasticsearch / OpenSearch"/>
-  <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"/>
-  <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"/>
-  <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Scattered squares fall into neat rows, then every one gets checked" width="100%">
+</picture>
 </p>
 
+**Software and data engineer in Dublin.** Billions of rows, checked.
+
 <p>
-<a href="https://www.hamzagabajiwala.com"><picture>
+<a href="https://www.hamzagabajiwala.com/?ref=github"><picture>
     <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/link-website-m-v3-dark.svg">
     <source media="(max-width: 640px)" srcset="assets/link-website-m-v3-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/link-website-v3-dark.svg">
@@ -32,20 +28,17 @@
   </picture></a>
 </p>
 
-<p>
-<picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/about-m-v3-dark.svg">
-    <source media="(max-width: 640px)" srcset="assets/about-m-v3-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/about-v3-dark.svg">
-    <img src="assets/about-v3-light.svg" alt="About. I turn billions of events into audiences that ads can actually reach. I work on large-scale data pipelines and audience targeting systems that power programmatic advertising for hundreds of millions of users. I build and maintain batch scoring pipelines using Apache Spark, Airflow, and Kafka on AWS, and I have recently been integrating GenAI / LLM capabilities into our search retargeting systems. Now: building data pipelines and audience scoring systems at Yahoo. Exploring: LLMs in ad-tech search retargeting pipelines. M.Sc.: Computer Science, Trinity College Dublin (1:1). B.Tech: Computer Engineering, NMIMS University. Reach me: hamzajg16@gmail.com." width="100%">
-  </picture>
-</p>
+- **[Run my pipeline](https://www.hamzagabajiwala.com/?ref=github#demo)**: play my data pipeline game
+- **[URL Shortener](https://github.com/hamzzgab/url-shortener)**: FastAPI, Postgres, Redis
+- **[DAS-GAN](https://github.com/hamzzgab/das-gan)**: AI-made training images
+- **[Menace of the Seagull](https://github.com/hamzzgab/menace-of-the-seagull)**: VR bird attack
 
-<p>
-<picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/journey-m-v3-dark.svg">
-    <source media="(max-width: 640px)" srcset="assets/journey-m-v3-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/journey-v3-dark.svg">
-    <img src="assets/journey-v3-light.svg" alt="Journey. 2024 to now: Yahoo, Software Development Engineer, data pipelines, audience targeting, GenAI. 2022: Trinity College Dublin, M.Sc. Computer Science, 1:1. 2021: TIAA, industry experience. 2020: NDT Solutions, industry experience. 2018: MPSTME, NMIMS University, B.Tech Computer Engineering. 2016: Rajhans Vidyalaya, school." width="100%">
-  </picture>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"/>
+  <img src="https://skillicons.dev/icons?i=scala" height="48" alt="Scala"/>
+  <img src="assets/icons/spark.svg" height="48" alt="Apache Spark"/>
+  <img src="assets/icons/airflow.svg" height="48" alt="Apache Airflow"/>
+  <img src="assets/icons/kafka.svg" height="48" alt="Apache Kafka"/>
+  <img src="https://skillicons.dev/icons?i=aws" height="48" alt="AWS"/>
+  <img src="https://skillicons.dev/icons?i=elasticsearch" height="48" alt="Elasticsearch / OpenSearch"/>
 </p>
